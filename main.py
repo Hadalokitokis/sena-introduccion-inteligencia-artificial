@@ -18,8 +18,10 @@ siguiente_id = 1
 
 
 @app.get("/tareas")
-def listar() -> list[Tarea]:
-    return list(tareas.values())
+def listar(hecha: bool | None = None) -> list[Tarea]:
+    if hecha is None:
+        return list(tareas.values())
+    return [tarea for tarea in tareas.values() if tarea.hecha == hecha]
 
 
 @app.get("/tareas/{id}")
