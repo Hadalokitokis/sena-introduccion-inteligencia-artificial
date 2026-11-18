@@ -29,6 +29,15 @@ def obtener_tarea(id: int) -> Tarea:
     return tareas[id]
 
 
+@app.put("/tareas/{id}")
+def actualizar_tarea(id: int, datos: TareaNueva) -> Tarea:
+    if id not in tareas:
+        raise HTTPException(status_code=404, detail="Tarea no encontrada")
+    tarea = Tarea(id=id, **datos.model_dump())
+    tareas[id] = tarea
+    return tarea
+
+
 @app.post("/tareas", status_code=201)
 def crear(datos: TareaNueva) -> Tarea:
     global siguiente_id

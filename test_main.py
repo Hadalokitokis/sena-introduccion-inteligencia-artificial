@@ -48,3 +48,38 @@ def test_obtener_tarea_inexistente():
 
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "Tarea no encontrada"
+
+
+def test_actualizar_titulo_tarea():
+    creada = cliente.post("/tareas", json={"titulo": "Título inicial"}).json()
+
+    respuesta = cliente.put(
+        f"/tareas/{creada['id']}",
+        json={"titulo": "Título actualizado"},
+    )
+
+    assert respuesta.status_code == 200
+    assert respuesta.json()["titulo"] == "Título actualizado"
+    assert respuesta.json()["id"] == creada["id"]
+
+
+def test_marcar_tarea_completada():
+    creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
+
+    respuesta = cliente.put(
+        f"/tareas/{creada['id']}",
+        json={"titulo": creada["titulo"], "hecha": True},
+    )
+
+    assert respuesta.status_code == 200
+    assert respuesta.json()["hecha"] is True
+
+
+def test_actualizar_tarea_inexistente():
+    respuesta = cliente.put(
+        "/tareas/999",
+        json={"titulo": "Tarea inexistente"},
+    )
+
+    assert respuesta.status_code == 404
+    assert respuesta.json()["detail"] == "Tarea no encontrada"
