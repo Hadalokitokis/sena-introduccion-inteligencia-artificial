@@ -24,7 +24,6 @@ def test_crear_y_listar():
 
     assert respuesta.status_code == 201
 
-
     tarea = respuesta.json()
     assert tarea["titulo"] == "Estudiar FastAPI"
     assert tarea["hecha"] is False
@@ -32,7 +31,6 @@ def test_crear_y_listar():
 
     lista = cliente.get("/tareas").json()
     assert tarea in lista
-
 
 def test_obtener_tarea_existente():
     creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
@@ -42,13 +40,11 @@ def test_obtener_tarea_existente():
     assert respuesta.status_code == 200
     assert respuesta.json() == creada
 
-
 def test_obtener_tarea_inexistente():
     respuesta = cliente.get("/tareas/999")
 
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "Tarea no encontrada"
-
 
 def test_actualizar_titulo_tarea():
     creada = cliente.post("/tareas", json={"titulo": "Título inicial"}).json()
@@ -62,7 +58,6 @@ def test_actualizar_titulo_tarea():
     assert respuesta.json()["titulo"] == "Título actualizado"
     assert respuesta.json()["id"] == creada["id"]
 
-
 def test_marcar_tarea_completada():
     creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
 
@@ -74,7 +69,6 @@ def test_marcar_tarea_completada():
     assert respuesta.status_code == 200
     assert respuesta.json()["hecha"] is True
 
-
 def test_actualizar_tarea_inexistente():
     respuesta = cliente.put(
         "/tareas/999",
@@ -83,7 +77,6 @@ def test_actualizar_tarea_inexistente():
 
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "Tarea no encontrada"
-
 
 def test_eliminar_tarea_existente():
     creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
@@ -104,7 +97,6 @@ def test_eliminar_tarea_inexistente():
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "Tarea no encontrada"
 
-
 def test_listar_todas_las_tareas_sin_filtro():
     pendiente = cliente.post("/tareas", json={"titulo": "Pendiente"}).json()
     completada = cliente.post("/tareas", json={"titulo": "Completada"}).json()
@@ -117,7 +109,6 @@ def test_listar_todas_las_tareas_sin_filtro():
 
     assert respuesta.status_code == 200
     assert [tarea["hecha"] for tarea in respuesta.json()] == [False, True]
-
 
 def test_listar_tareas_completadas():
     cliente.post("/tareas", json={"titulo": "Pendiente"})
@@ -133,7 +124,6 @@ def test_listar_tareas_completadas():
     assert [tarea["id"] for tarea in respuesta.json()] == [completada["id"]]
     assert respuesta.json()[0]["hecha"] is True
 
-
 def test_listar_tareas_pendientes():
     completada = cliente.post("/tareas", json={"titulo": "Completada"}).json()
     pendiente = cliente.post("/tareas", json={"titulo": "Pendiente"}).json()
@@ -147,7 +137,6 @@ def test_listar_tareas_pendientes():
     assert respuesta.status_code == 200
     assert [tarea["id"] for tarea in respuesta.json()] == [pendiente["id"]]
     assert respuesta.json()[0]["hecha"] is False
-
 
 def test_listar_tareas_sin_coincidencias():
     cliente.post("/tareas", json={"titulo": "Pendiente"})
