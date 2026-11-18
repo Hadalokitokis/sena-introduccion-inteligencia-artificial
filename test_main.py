@@ -83,3 +83,23 @@ def test_actualizar_tarea_inexistente():
 
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "Tarea no encontrada"
+
+
+def test_eliminar_tarea_existente():
+    creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
+
+    respuesta = cliente.delete(f"/tareas/{creada['id']}")
+
+    assert respuesta.status_code == 204
+    assert respuesta.content == b""
+    assert all(
+        tarea["id"] != creada["id"]
+        for tarea in cliente.get("/tareas").json()
+    )
+
+
+def test_eliminar_tarea_inexistente():
+    respuesta = cliente.delete("/tareas/999")
+
+    assert respuesta.status_code == 404
+    assert respuesta.json()["detail"] == "Tarea no encontrada"

@@ -38,6 +38,13 @@ def actualizar_tarea(id: int, datos: TareaNueva) -> Tarea:
     return tarea
 
 
+@app.delete("/tareas/{id}", status_code=204)
+def eliminar_tarea(id: int) -> None:
+    if id not in tareas:
+        raise HTTPException(status_code=404, detail="Tarea no encontrada")
+    del tareas[id]
+
+
 @app.post("/tareas", status_code=201)
 def crear(datos: TareaNueva) -> Tarea:
     global siguiente_id
