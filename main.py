@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
 app = FastAPI(title="API de tareas")
@@ -20,6 +20,13 @@ siguiente_id = 1
 @app.get("/tareas")
 def listar() -> list[Tarea]:
     return list(tareas.values())
+
+
+@app.get("/tareas/{id}")
+def obtener_tarea(id: int) -> Tarea:
+    if id not in tareas:
+        raise HTTPException(status_code=404, detail="Tarea no encontrada")
+    return tareas[id]
 
 
 @app.post("/tareas", status_code=201)
