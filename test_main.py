@@ -32,6 +32,21 @@ def test_crear_y_listar():
     lista = cliente.get("/tareas").json()
     assert tarea in lista
 
+def test_crear_tarea_sin_titulo_devuelve_422():
+    respuesta = cliente.post("/tareas", json={})
+
+    assert respuesta.status_code == 422
+
+def test_crear_tarea_con_titulo_de_tipo_invalido_devuelve_422():
+    respuesta = cliente.post("/tareas", json={"titulo": 123})
+
+    assert respuesta.status_code == 422
+
+def test_obtener_tarea_con_identificador_no_numerico_devuelve_422():
+    respuesta = cliente.get("/tareas/abc")
+
+    assert respuesta.status_code == 422
+
 def test_obtener_tarea_existente():
     creada = cliente.post("/tareas", json={"titulo": "Estudiar FastAPI"}).json()
 
@@ -68,6 +83,22 @@ def test_marcar_tarea_completada():
 
     assert respuesta.status_code == 200
     assert respuesta.json()["hecha"] is True
+
+def test_put_reemplaza_tarea_y_hecha_vuelve_a_false_si_se_omite():
+    creada = cliente.post("/tareas", json={"titulo": "Tarea inicial"}).json()
+    cliente.put(
+        f"/tareas/{creada['id']}",
+        json={"titulo": creada["titulo"], "hecha": True},
+    )
+
+    respuesta = cliente.put(
+        f"/tareas/{creada['id']}",
+        json={"titulo": "Tarea reemplazada"},
+    )
+
+    assert respuesta.status_code == 200
+    assert respuesta.json()["titulo"] == "Tarea reemplazada"
+    assert respuesta.json()["hecha"] is False
 
 def test_actualizar_tarea_inexistente():
     respuesta = cliente.put(

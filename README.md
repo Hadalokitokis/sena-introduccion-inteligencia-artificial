@@ -10,12 +10,13 @@ Esta API permite gestionar tareas para practicar los conceptos básicos del desa
 - Listar todas las tareas o filtrarlas por estado.
 - Consultar una tarea por su identificador.
 - Actualizar el título y el estado de una tarea.
+- `PUT` reemplaza los datos de la tarea; si se omite `hecha`, su valor vuelve a `False`.
 - Eliminar tareas.
 - Documentación interactiva con Swagger UI.
 
 ## Tecnologías utilizadas
 
-- Python 3
+- Python 3.10 o superior
 - FastAPI
 - Pydantic 2
 - Uvicorn
