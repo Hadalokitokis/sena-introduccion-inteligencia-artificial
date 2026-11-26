@@ -1,3 +1,5 @@
+from datetime import date
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
@@ -7,6 +9,7 @@ app = FastAPI(title="API de tareas")
 class TareaNueva(BaseModel):
     titulo: str
     hecha: bool = False
+    fecha_limite: date | None = None
 
 
 class Tarea(TareaNueva):
@@ -18,10 +21,26 @@ siguiente_id = 1
 
 
 @app.get("/tareas")
-def listar(hecha: bool | None = None) -> list[Tarea]:
-    if hecha is None:
-        return list(tareas.values())
-    return [tarea for tarea in tareas.values() if tarea.hecha == hecha]
+def listar(
+    hecha: bool | None = None,
+    vencida: bool | None = None,
+) -> list[Tarea]:
+    resultado = list(tareas.values())
+    if hecha is not None:
+        resultado = [tarea for tarea in resultado if tarea.hecha == hecha]
+    if vencida is not None:
+        hoy = date.today()
+        resultado = [
+            tarea
+            for tarea in resultado
+            if (
+                tarea.fecha_limite is not None
+                and tarea.fecha_limite < hoy
+                and not tarea.hecha
+            )
+            == vencida
+        ]
+    return resultado
 
 
 @app.get("/tareas/{id}")

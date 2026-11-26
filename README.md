@@ -9,10 +9,24 @@ Esta API permite gestionar tareas para practicar los conceptos básicos del desa
 - Crear tareas.
 - Listar todas las tareas o filtrarlas por estado.
 - Consultar una tarea por su identificador.
-- Actualizar el título y el estado de una tarea.
+- Actualizar el título, el estado y la fecha límite de una tarea.
 - `PUT` reemplaza los datos de la tarea; si se omite `hecha`, su valor vuelve a `False`.
 - Eliminar tareas.
 - Documentación interactiva con Swagger UI.
+
+## Fechas límite y tareas vencidas
+
+Al crear o actualizar una tarea, puedes incluir el campo opcional `fecha_limite` con una fecha en formato ISO `YYYY-MM-DD`. Si no se especifica, la tarea no tiene fecha límite.
+
+Una tarea está vencida únicamente si su fecha límite es anterior a hoy y la tarea no está completada. Por tanto, las tareas sin fecha límite, con fecha límite de hoy o completadas no están vencidas.
+
+El endpoint `GET /tareas` admite los filtros opcionales `vencida=true` para listar tareas vencidas y `vencida=false` para listar las que no están vencidas, incluidas las tareas sin fecha límite. Por ejemplo:
+
+```http
+GET /tareas?vencida=true
+```
+
+Los filtros `hecha` y `vencida` se pueden combinar; cuando se proporcionan ambos, se aplican las dos condiciones. Por ejemplo, `GET /tareas?hecha=false&vencida=true` lista tareas pendientes que están vencidas.
 
 ## Tecnologías utilizadas
 
