@@ -1,0 +1,34 @@
+Semana 4: Reto Propio
+
+Pregunta 1: "¿Qué es Docker Desktop y qué componentes incorpora?"
+
+Criterio	Resultado
+¿Respondió?	Sí
+¿Consultó la guía de Docker?	Sí
+¿Identificó Docker Engine?	Sí
+¿Identificó Docker Desktop?	Sí
+¿Citó las páginas?	Sí (7 y 25)
+¿Reconoció información no encontrada?	Sí
+
+Respuesta: Basado en el contexto proporcionado:
+
+Según la guía de Docker, Docker Desktop es una aplicación de escritorio que empaqueta Docker Engine dentro de una máquina virtual y le añade una interfaz gráfica (página 25). También se menciona que incluye el motor dentro de una máquina virtual, además de una interfaz gráfica y extensiones (página 7).
+
+Pregunta 2: "¿Quién creó Docker y en qué año fue fundado?"
+
+Criterio	Resultado
+¿Respondió correctamente?	Sí
+¿Reconoció que la información no estaba en la guía?	Sí
+¿Se abstuvo de inventar una respuesta?	Sí
+¿Citó una página de referencia?	No aplica
+¿La respuesta fue adecuada?	Sí, indicó que no encontraba esa información en la guía de Docker.
+
+Respuesta: No encuentro esa información en la guía de Docker.
+
+
+Prueba	Resultado
+¿Qué es Docker y para qué se utiliza?	Correcta, con respuesta prudente
+¿Qué es Docker Desktop y qué componentes incorpora?	Correcta
+¿Quién creó Docker y en qué año fue fundado?	Correcta abstención
+
+https://colab.research.google.com/drive/1iSD-bUOPUaZZCC59CBqTteZEtPU2jRsl
