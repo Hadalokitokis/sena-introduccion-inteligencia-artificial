@@ -1,0 +1,87 @@
+Semana 1: # Configuración inicial del proyecto — 17 de noviembre de 2026
+
+## GitHub y Codespaces
+
+- Abrí una cuenta de GitHub y accedí a GitHub Codespaces.
+- Creé un repositorio llamado `sena-introduccion-inteligencia-artificial`.
+- El repositorio se creó inicialmente como privado.
+- Seleccioné una configuración de Codespace con 2 núcleos, 8 GB de RAM y 32 GB de almacenamiento.
+- Abrí el entorno de VS Code y comencé a construir una API para la gestión de tareas.
+
+## Entorno de desarrollo
+
+- Python: 3.14.2
+- pip: 26.2.2
+
+## Configuración de Git
+
+Creé un entorno virtual:
+
+```bash
+python -m venv .venv
+```
+
+Lo activé mediante:
+
+```bash
+source .venv/bin/activate
+```
+
+Consulté la versión de pip:
+
+```bash
+python -m pip --version
+```
+
+El entorno virtual recibió el nombre `.venv`.
+
+Para evitar que Git subiera el entorno virtual al repositorio, lo agregué al archivo `.gitignore`:
+
+```bash
+echo ".venv/" >> .gitignore
+```
+
+Verifiqué su contenido:
+
+```bash
+cat .gitignore
+```
+
+Guardé la configuración inicial:
+
+```bash
+git add .gitignore
+git commit -m "chore: configure Python virtual environment ignore"
+git status
+```
+
+# Historial de commits y funcionalidades implementadas
+
+Los siguientes commits quedaron registrados en el proyecto:
+
+| Commit | Descripción |
+|---|---|
+| `e9fb627` | API inicial y pruebas |
+| `832fe64` | GET: consultar una tarea por su identificador |
+| `f0084bb` | PUT: actualizar tareas |
+| `eebbd2d` | DELETE: eliminar tareas |
+| `b6eed8f` | Filtrado de tareas |
+| `2f8bcde` | Configuración inicial |
+
+## Consulta de tareas por identificador
+
+Commit: `832fe64`
+
+Funcionalidad: consultar una tarea utilizando su identificador (ID).
+
+El historial de commits también registra la operación de actualización mediante el commit `f0084bb`.
+
+## Sincronización del repositorio
+
+El proyecto se envió a GitHub utilizando:
+
+```bash
+git push origin main
+```
+
+La rama utilizada fue `main`.
