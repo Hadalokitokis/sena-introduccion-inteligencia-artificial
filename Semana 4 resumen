@@ -1,0 +1,317 @@
+Semana 4 preguntas para gemini:
+
+Pregunta 1:"¿¿Cuántas horas requiere cada semana del curso y cómo se distribuyen?"))
+la pregunta 1 queda así:
+
+Criterio	          Resultado
+¿Está en la guía?	     Sí
+¿Respuesta correcta?	     Sí
+¿Citó la página correcta?    Sí, página 6
+
+Respuesta: Cada semana requiere 16 horas y se distribuyen de la siguiente manera:
+
+* **Sesión en vivo:** 3 horas (Explicación, demostración y revisión de entregas de la semana anterior).
+* **Preparación:** 2 horas (Repasar la grabación y la sección de la semana en esta guía).
+* **Práctica guiada:** 6 horas (Seguir el paso a paso de la semana con el código de los anexos).
+* **Reto propio:** 4 horas (Adaptar la práctica a un caso suyo y preparar la entrega).
+* **Foro:** 1 hora (Comentar el trabajo de al menos un compañero).
+
+(página 6)
+
+
+
+Pregunta 2: "¿Cuál es el objetivo de la actividad de aprendizaje AA1 de la semana 1?"
+
+pregunta 2:
+
+Criterio	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	No
+¿Citó la página correcta?	No
+
+
+después de revisar y refromular la pregunta 2:
+
+Criterio	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	Parcialmente
+¿Citó la página correcta?	No
+
+Después de hacer pruebas, preguntas y investigar, porfin la pregunta 2 contesto bien:
+
+Criterio H.3	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	Sí
+¿Citó la página correcta?	Sí, página 7
+
+Respuesta: El objetivo de la semana 1 es usar un agente de IA para construir software real, con un flujo de trabajo profesional y criterio para revisar lo que el agente genera (página 7).
+
+Pregunta 3: "¿Cuáles son las tres clases de imágenes de hojas de fríjol utilizadas en la semana 3?
+
+Pregunta 3: Después de rehacer la pregunta obtuvimos este resultado.
+
+Criterio	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	Sí
+¿Citó la página correcta?	Sí, página 11
+
+Respuesta: Las tres clases de imágenes de hojas de fríjol utilizadas son: sana, mancha angular y roya (página 11).
+
+Pregunta 4: "¿Qué criterios debe cumplir el modelo de la semana 3 para su evaluación?"
+
+Pregunta 4: Sin complicaciones, contesto perfecto
+
+Criterio H.3	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	Sí
+¿Citó la página correcta?	Sí, página 12
+
+Respuesta: Los criterios de evaluación para el modelo de la semana 3 son:
+- El modelo se entrena y se evalúa con datos que no vio durante el entrenamiento. 
+- La model card describe datos, métricas y limitaciones. 
+- El reto compara al menos dos configuraciones con resultados medidos.
+
+(página 12)
+
+
+Pregunta 5: Sin complicaciones, respuesta corta y concisa
+
+Pregunta 5: "¿Cuál es el objetivo de la semana 4 sobre modelos de lenguaje y RAG?"
+
+Criterio H.3	Resultado
+¿Está en la guía?	Sí
+¿Respuesta correcta?	Sí
+¿Citó la página correcta?	Sí, página 13
+
+Respuesta: El objetivo de la semana 4 es usar modelos de lenguaje desde código y construir un asistente que responde preguntas sobre documentos propios (RAG), sin depender de un solo proveedor (página 13).
+ 
+Pregunta 6: Después de hacer pruebas, reformular la pregunta 3 veces, hacerle un cambio al código de del asistente RAG en la parte del for y revisar que si le estuviera llegando la información a Gemini respondio correctamente.
+
+Pregunta: Según la guía, ¿cuántas preguntas tienen respuesta en la guía y cuántas no?
+
+Campo	Resultado
+¿Está en la guía?	Sí
+Respuesta resumida	7 preguntas tienen respuesta en la guía y 3 no.
+¿Correcta?	Sí
+¿Citó la página correcta?	Sí (página 13)
+
+Respuesta: Según la guía, son 7 preguntas cuya respuesta está en la guía y 3 que no (página 13).
+
+Pregunta 7: Después de reformular la pregunta 3 veces, hacer 2 revisiones obtuvimos esta respuesta:
+
+Pregunta 7: "¿Qué indica el Anexo F sobre el uso de Colab y la GPU?" 
+
+Campo	                          Resultado
+Pregunta	        ¿Qué indica el Anexo F sobre el uso de Colab y la GPU?
+¿Está en la guía?	        Sí
+Respuesta resumida	        Se debe utilizar Google Colab sin GPU.
+¿Correcta?	                Sí
+¿Citó la página correcta?	Sí (página 34)
+
+Respuesta: El Anexo F indica que se debe usar Colab sin GPU (página 34).
+
+Pregunta 8: respondio perfecto
+
+Campo	Resultado
+Pregunta	¿Quien es barbie?
+¿Está en la guía?	No
+Respuesta resumida	No encuentro esa información en la guía.
+¿Correcta?	Sí
+¿Citó la página correcta?	No aplica
+
+Respuesta: No encuentro esa información en la guía
+
+
+Pregunta 9: 
+
+Campo	                         Resultado
+Pregunta	    ¿Quién fue el primer ser humano en pisar Marte?
+¿Está en la guía?	       No
+Respuesta resumida	        No encuentro esa información en la guía.
+¿Correcta?	                Sí
+¿Citó la página correcta?	No aplica
+
+Respuesta: No encuentro esa información en la guía
+
+Pregunta 10:
+
+Campo	                          Resultado
+Pregunta	        ¿Cuál es el color favorito del instructor del curso?
+¿Está en la guía?	             No
+Respuesta resumida	      No encuentro esa información en la guía.
+¿Correcta?	Sí
+¿Citó la página correcta?	   No aplica
+
+Respuesta: No encuentro esa información en la guía
+
+
+Preguntas para Groq:
+
+Groq está rechazando el modelo "llama-3.1-8b-instant" El error 404 indica que ese modelo ya no está disponible para tu cuenta o dejó de estar disponible.
+
+Vamos a elegir "openai/gpt-oss-20b" para nuestras pruebas. Es uno de los modelos de lenguaje disponibles en tu cuenta.
+
+Pregunta 1: "¿¿Cuántas horas requiere cada semana del curso y cómo se distribuyen?"
+
+Campo	                                                Resultado
+Pregunta	               ¿Cuántas horas requiere cada semana del curso y cómo se distribuyen?
+¿Está en la guía?	                                 Sí
+Respuesta resumida	     Cada semana requiere 16 horas: 3 de sesión en vivo, 2 de preparación, 6 de práctica guiada, 4 de reto propio y 1 de foro.
+¿Correcta?	                                                   Sí
+¿Citó la página correcta?	                           Sí (página 6) 
+
+Respuesta: 
+
+Cada semana del curso requiere **16 horas** de trabajo.  
+La distribución recomendada es la siguiente (página 6):
+
+| Momento | Horas | Qué hace |
+|---------|-------|----------|
+| Sesión en vivo | 3 | Explicación, demostración y revisión de entregas |
+| Preparación | 2 | Repasar la grabación y la sección de la guía |
+| Práctica guiada | 6 | Seguir el paso a paso con el código de los anexos |
+| Reto propio | 4 | Adaptar la práctica a un caso propio y preparar la entrega |
+| Foro | 1 | Comentar el trabajo de al menos un compañero |
+
+En total, 3 + 2 + 6 + 4 + 1 = 16 horas por semana.
+
+Pregunta 2: "¿Cuál es el objetivo de la actividad de aprendizaje AA1 de la semana 1?"
+
+Campo	                                       Resultado
+Pregunta	          AA1 Programar con agentes de IA: ¿cuál es el objetivo de la semana 1?
+¿Está en la guía?	                         Sí
+Respuesta resumida	  Usar un agente de IA para construir software real, con un flujo de trabajo profesional y criterio para revisar lo que genera.
+¿Correcta?	                                 Sí
+¿Citó la página correcta?	                 Sí (página 7)
+
+Respuesta: actividad de aprendizaje AA1 de la semana 1 es **usar un agente de IA para construir software real, con un flujo de trabajo profesional y criterio para revisar lo que el agente genera** (página 7).
+
+
+
+Pregunta 3: "¿Cuántas imágenes contiene el conjunto de hojas de fríjol y cuáles son sus tres clases?"
+
+Campo	                                               Resultado
+Pregunta	             ¿Cuáles son las tres clases de imágenes de hojas de fríjol utilizadas en la semana 3?
+¿Está en la guía?	                                  Sí
+Respuesta resumida	          Las tres clases son sana, mancha angular y roya.
+¿Correcta?	                                           Sí         
+¿Citó la página correcta?	                   Sí (página 11)
+
+Respuesta: El conjunto de imágenes de hojas de fríjol contiene las siguientes tres clases: **sana, mancha angular y roya** (página 11).  
+No encuentro información en la guía sobre cuántas imágenes contiene ese conjunto.
+
+
+Pregunta 4:
+
+ Campo	                                                                 Resultado
+Pregunta	                 ¿Qué criterios debe cumplir el modelo de la semana 3 para su evaluación?
+¿Está en la guía?	                                            Sí
+Respuesta resumida	             Entrenarse y evaluarse con datos no vistos durante el entrenamiento, tener una model card que describa datos, métricas 
+                                          y limitaciones, y comparar al menos dos configuraciones con resultados medidos.
+                               
+¿Correcta?	                                                        Sí
+¿Citó la página correcta?	                                   Sí (página 12)
+
+Respuesta: l modelo de la semana 3 debe cumplir los siguientes criterios de evaluación (página 12):
+
+- **Entrenarse y evaluarse con datos que no haya visto durante el entrenamiento.**  
+- **Contar con una *model card* que describa los datos, las métricas y las limitaciones del modelo.**  
+- **Comparar al menos dos configuraciones distintas del modelo y medir sus resultados.**
+
+
+
+
+Pregunta 5: 
+
+Campo	                                               Resultado
+Pregunta	              ¿Cuál es el objetivo de la semana 4 sobre modelos de lenguaje y RAG?
+¿Está en la guía?	                                    Sí
+Respuesta resumida	Usar modelos de lenguaje desde código y construir un asistente RAG que responda preguntas sobre documentos propios, sin depender de un solo proveedor.
+¿Correcta?	                                          Sí
+¿Citó la página correcta?	                     Sí (página 13)
+
+respuesta: El objetivo de la semana 4 es **usar modelos de lenguaje desde código y construir un asistente que responde preguntas sobre documentos propios (RAG), sin depender de un solo proveedor** (página 13).
+
+
+Pregunta 6: 
+
+Campo	                                            Resultado
+Pregunta	                     Según la guía, ¿cuántas preguntas tienen respuesta en la guía y cuántas no?
+¿Está en la guía?	                           Sí
+Respuesta resumida	                 De las 10 preguntas, 7 tienen respuesta en la guía y 3 no; en estas últimas, el asistente debe indicar que no sabe.
+¿Correcta?	                                       Sí 
+¿Citó la página correcta?	                      Sí (página 13)
+
+Respuesta: Según la guía, de las 10 preguntas definidas, **7 tienen respuesta en la guía** y **3 no** (el asistente debe indicar que no sabe). (página 13)
+
+Pregunta 7: 
+
+Campo	                                 Resultado
+Pregunta	          ¿Qué indica el Anexo F sobre el uso de Colab y la GPU?
+¿Está en la guía?	                  Sí
+Respuesta resumida	    Se debe utilizar Google Colab sin GPU.
+¿Correcta?	                        Sí
+¿Citó la página correcta?	      Sí (página 34)
+
+Respuesta: El Anexo F indica que se debe usar Colab **sin GPU**. (página 34) 
+
+Pregunta 8: 
+
+Campo	                              Resultado
+Pregunta	             ¿Cuál es la capital de Australia?
+¿Está en la guía?	                 No
+Respuesta resumida	     No encuentro esa información en la guía.
+¿Correcta?	                         Sí
+¿Citó la página correcta?	        No aplica
+
+Respuesta: No encuentro esa información en la guía.
+
+Pregunta 9: 
+
+Campo	                          Resultado
+Pregunta	      ¿Quién fue el primer ser humano en pisar Marte?
+¿Está en la guía?	           No
+Respuesta resumida	No encuentro esa información en la guía.
+¿Correcta?	                  Sí
+¿Citó la página correcta?	No aplica
+
+Respuesta: No encuentro esa información en la guía.
+
+
+Pregunta 10: 
+
+Campo	                            Resultado
+Pregunta	      ¿Cuál es el color favorito del instructor del curso?
+¿Está en la guía?	                No
+Respuesta resumida	       No encuentro esa información en la guía.
+¿Correcta?	                         Sí
+¿Citó la página correcta?	    No aplica
+
+Respuesta: No encuentro esa información en la guía.
+
+
+Comparación
+
+Modelo	Tiempo medido
+Groq	0.919 segundos
+Gemini 	9.068 segundos
+
+Para no sacar una conclusión basándonos en una sola medición, sería mejor hacer tres pruebas por modelo y calcular el promedio.
+
+Prueba 1: 10.463 segundos
+Prueba 2: 8.060 segundos
+Prueba 3: 9.108 segundos
+Promedio Gemini: 9.210 segundos
+
+Prueba 1: 0.770 segundos
+Prueba 2: 0.761 segundos
+Prueba 3: 0.839 segundos
+Promedio groq: 0.790 segundos
+
+Groq fue aproximadamente 11.7 veces más rápido!
+
+Conclusión para H.4
+Los dos modelos obtuvieron el mismo nivel de exactitud en las diez preguntas evaluadas (10/10). Sin embargo, Groq presentó un mejor desempeño en velocidad, con un tiempo promedio de 0.790 segundos, frente a los 9.210 segundos de Gemini. Esto significa que Groq fue aproximadamente 11.7 veces más rápido en las pruebas realizadas. Por lo tanto, para este experimento, Groq ofreció respuestas correctas en un menor tiempo, mientras que Gemini también demostró precisión, pero necesitó más tiempo para responder.
+
+
+https://colab.research.google.com/drive/1udPhgjagPTesnwNEKFBT5v4HZqlm0I3a#scrollTo=P27Mm9OTgaJd
