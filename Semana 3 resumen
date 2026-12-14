@@ -1,0 +1,225 @@
+Semana 3: Redes neuronales y Transfer Learning
+
+Recordemos lo que aprendimos en la Semana 2.
+
+En Machine Learning utilizamos datos para que un modelo aprenda a reconocer patrones y pueda realizar predicciones.
+
+Por ejemplo, en nuestro proyecto de los billetes, utilizamos características numéricas para identificar si un billete era auténtico o falso.
+
+Ahora vamos a dar un paso más.
+
+Una red neuronal es un modelo de inteligencia artificial formado por unidades de procesamiento llamadas neuronas artificiales, organizadas en capas.
+
+Su trabajo es aprender patrones a partir de los datos.
+
+Imagina que queremos enseñarle a una computadora a reconocer una hoja de fríjol enferma.
+
+Le mostramos miles de fotografías y el modelo empieza a aprender características como:
+- El color de las hojas.
+- La forma de las manchas.
+- La textura.
+- Los patrones de las enfermedades.
+Después de aprender, podemos mostrarle una fotografía nueva y pedirle que identifique qué está viendo. 
+
+
+Capa de entrada: recibe la información. Por ejemplo, una fotografía.
+
+Capas ocultas: procesan la información y aprenden patrones.
+
+Capa de salida: produce una respuesta. Por ejemplo, hoja sana, mancha angular o roya.
+
+
+¿Qué son los pesos?
+Los pesos son valores numéricos que determinan cuánto influye una información en el resultado de una neurona.
+
+Imagina que la red descubre que las manchas de una hoja son importantes para reconocer una enfermedad.
+
+Durante el entrenamiento, ajusta sus pesos para aprender a reconocer esos patrones.
+
+En otras palabras: los pesos son parte de lo que el modelo va ajustando mientras aprende. 
+
+Qué es la función de pérdida?
+Es una medida que indica qué tan equivocada está la predicción del modelo.
+
+Por ejemplo:
+- Respuesta correcta: hoja sana.
+- Predicción del modelo: roya.
+- Resultado: cometió un error.
+La función de pérdida mide ese error.
+
+Cuanto menor sea la pérdida, mejor será el resultado en ese ejemplo, aunque necesitamos evaluar también otras métricas.
+
+
+¿Qué es el descenso de gradiente?
+Es un procedimiento que ayuda al modelo a ajustar sus pesos para reducir los errores.
+
+Podemos imaginarlo como alguien que intenta bajar una montaña buscando el camino hacia el punto más bajo.
+- Si el error es grande, el modelo necesita mejorar.
+- Ajusta sus pesos.
+- Vuelve a realizar predicciones.
+- Comprueba si el error disminuyó.
+Este proceso se repite durante el entrenamiento.
+
+¿Por qué utilizamos una GPU?
+Una GPU permite realizar muchísimas operaciones matemáticas en paralelo.
+
+Entrenar redes neuronales con imágenes requiere una gran cantidad de cálculos.
+
+Por eso utilizaremos Google Colab con una GPU T4, que nos ayudará a acelerar el entrenamiento.
+
+¡Este es uno de los conceptos más importantes de la semana!
+
+Transfer Learning significa aprendizaje por transferencia.
+
+Te lo explico con un ejemplo.
+
+Imagina que una persona ya sabe reconocer:
+- Perros.
+- Gatos.
+- Árboles.
+- Automóviles.
+- Personas.
+- Miles de objetos diferentes.
+Ahora queremos enseñarle a reconocer tres tipos de hojas de fríjol.
+
+No necesitamos enseñarle desde cero qué es una imagen, qué son los colores o cómo identificar formas.
+
+Aprovechamos lo que ya aprendió y lo adaptamos a nuestra tarea.
+
+Eso es Transfer Learning.
+
+En nuestro ejercicio utilizaremos un modelo llamado Vision Transformer (ViT).
+
+Es un modelo de inteligencia artificial diseñado para analizar imágenes y reconocer patrones visuales.
+
+Nosotros utilizaremos un modelo que ya fue entrenado previamente y lo adaptaremos a nuestras tres categorías.
+
+¿Qué es una Model Card?
+Es un documento que acompaña a nuestro modelo y explica sus características.
+
+Por ejemplo:
+- ¿Para qué sirve?
+- ¿Con qué datos fue entrenado?
+- ¿Qué resultados obtuvo?
+- ¿Cuáles son sus limitaciones?
+- ¿En qué situaciones debe utilizarse?
+Es como la ficha técnica de nuestro modelo.
+¿Qué son los modelos abiertos y cerrados?
+- Modelos abiertos: permiten acceder a determinados elementos del modelo, como sus pesos o código, según sus condiciones de distribución y licencia.
+- Modelos cerrados: tienen restricciones de acceso, modificación o distribución.
+Debemos revisar siempre las licencias y condiciones de uso. Que un modelo esté disponible públicamente no significa que podamos utilizarlo sin restricciones.
+
+
+Paso 1. Preparar Google Colab
+Necesitamos:
+- Abrir Google Colab.
+- Activar una GPU T4.
+- Instalar las librerías necesarias.
+Las librerías son herramientas de Python que nos permiten realizar diferentes tareas.
+
+
+Paso 2. Cargar las imágenes de hojas de fríjol
+Trabajaremos con tres categorías: 
+
+Sana
+
+Mancha angular
+
+Roya
+
+
+El modelo tendrá que aprender a distinguir estas tres categorías.
+
+También revisaremos cuántas imágenes tenemos y cómo están distribuidas.
+
+
+Paso 3. Entrenar nuestro modelo ViT
+Utilizaremos Transfer Learning para adaptar el modelo a las fotografías de las hojas.
+
+Aquí aprenderemos a configurar el entrenamiento, las épocas y la tasa de aprendizaje.
+
+¿Qué es una época?
+
+Una época es una pasada completa del modelo por todos los datos de entrenamiento.
+
+Por ejemplo, si entrenamos durante 3 épocas, el modelo recorrerá tres veces el conjunto de entrenamiento.
+
+
+Paso 4. Evaluar el modelo
+Aquí comprobaremos qué tan bien aprendió.
+
+Algo muy importante: utilizaremos imágenes de prueba que el modelo no haya visto durante el entrenamiento.
+
+Esto nos permitirá comprobar si realmente aprendió a reconocer las enfermedades y no simplemente memorizó las fotografías.
+
+También probaremos el modelo con una fotografía.
+
+
+Paso 5. Publicar el modelo en Hugging Face
+Después de entrenarlo, subiremos nuestro modelo a nuestra cuenta de Hugging Face.
+
+Para esto necesitamos una cuenta y un token con permisos de escritura.
+
+El resultado será un enlace público o accesible según la configuración de nuestro repositorio.
+
+
+Paso 6. Crear nuestra Model Card
+Documentaremos nuestro trabajo.
+
+Explicaremos el objetivo, los datos utilizados, las métricas obtenidas y las limitaciones del modelo.
+
+
+5. El reto propio
+Esta parte es obligatoria y muy importante para conseguir nuestra nota de 5.0.
+
+SENA nos pide cambiar al menos un elemento del entrenamiento y comparar los resultados.
+
+Por ejemplo:
+Experimento	   Configuración	 Épocas
+
+Experimento 1	   ViT original	          3
+Experimento 2	   ViT original	          5
+
+Después compararemos los resultados reales.
+
+Podemos utilizar métricas como:
+- Accuracy (exactitud).
+- Precision (precisión).
+- Recall (sensibilidad).
+- F1-score.
+No vamos a inventar resultados ni a asumir que una configuración es mejor que otra. Los mediremos.
+
+6. ¿Qué debemos entregar?
+Estos son los criterios que debemos cumplir:
+Lista de verificación — Semana 3
+Progreso
+
+0/11
+
+
+
+[ ] Notebook de Google Colab funcionando correctamente
+[ ] GPU T4 configurada y verificada
+[ ] Conjunto de imágenes cargado correctamente
+[ ] Modelo ViT entrenado
+[ ] Evaluación con imágenes que no participaron en el entrenamiento
+[ ] Prueba con una fotografía
+[ ] Comparación de al menos dos configuraciones
+[ ] Tabla con resultados medidos
+[ ] Modelo publicado en Hugging Face
+[ ] Model Card completa
+[ ] Enlace al notebook y al modelo
+
+
+7. ¿Cómo vamos a trabajar?
+Quiero que sigamos una metodología similar a la que utilizamos en la Semana 2:
+1. Primero revisamos la guía oficial y todos sus anexos.
+2. Después revisamos el notebook de la Semana 3.
+3. Explicamos cada concepto antes de ejecutar el código.
+4. Ejecutamos las celdas en orden.
+5. Revisamos los resultados y corregimos los errores.
+6. Desarrollamos el reto propio.
+7. Preparamos la Model Card.
+8. Verificamos todos los criterios de evaluación antes de entregar.
+
+https://colab.research.google.com/drive/1dQyzKrM4RgebOzz-fju1qjN0kazyhKW5#scrollTo=gKDtLC0FEB3D
